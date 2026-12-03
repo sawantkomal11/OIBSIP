@@ -62,7 +62,9 @@ This project provided practical experience in data cleaning, exploratory data an
 
 ## Live Demo
 
-https://github.com/user-attachments/assets/3cb57c92-ff3c-4d71-ae17-89679fc1c403
+https://github.com/user-attachments/assets/4a47c286-0582-4ba6-8c33-152b5347b72d
+
+
 
 ## Author
 **Komal Kishor Sawant**
