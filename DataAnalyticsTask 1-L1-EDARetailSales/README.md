@@ -64,3 +64,10 @@ The analysis provides insights into sales performance, customer distribution, pr
 
 ## Conclusion
 This project demonstrates the use of Python libraries for exploratory data analysis and visualisation. The findings can support business decisions related to inventory management, customer targeting and sales strategies.
+
+## Live Demo
+
+
+
+https://github.com/user-attachments/assets/265cc4c7-4869-4ca9-b229-a1fcd78a4017
+
