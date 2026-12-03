@@ -67,7 +67,4 @@ This project demonstrates the use of Python libraries for exploratory data analy
 
 ## Live Demo
 
-
-
-https://github.com/user-attachments/assets/265cc4c7-4869-4ca9-b229-a1fcd78a4017
-
+https://github.com/user-attachments/assets/85363028-166d-4cde-8b8a-f42d7b14683d
